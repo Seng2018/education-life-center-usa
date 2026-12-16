@@ -3127,6 +3127,30 @@ export const ActionDefs = {
     },
   }),
 
+  // Free-services site (Founder, 2026-12-15): staff need the actual
+  // reminder and partner/donor contacts to follow up, so this staff-only
+  // action returns them behind the same admin code. Nothing here is public.
+  adminContacts: defineAction({
+    description:
+      "STAFF ONLY (admin code checked server-side): returns the free-reminder sign-ups (membership_waitlist rows) and the partner/donor registrations, newest first, so staff can send reminders and reply to partners.",
+    request: z.object({ adminCode: z.string().min(1).max(100) }),
+    response: z.object({
+      reminders: z.array(z.object({ id: z.number(), fullName: z.string(), email: z.string(), phone: z.string(), city: z.string(), note: z.string(), createdAt: z.number() })),
+      partners: z.array(z.object({ id: z.number(), orgName: z.string(), partnerType: z.string(), servicesInterest: z.string(), contactName: z.string(), email: z.string(), phone: z.string(), city: z.string(), message: z.string(), status: z.string(), createdAt: z.number() })),
+    }),
+    async handler(ctx, args) {
+      if (!(await adminCodeMatches(ctx, args.adminCode))) {
+        throw new Error("Admin access denied — that code is not correct. Operations stay locked.");
+      }
+      const db = ctx.db<typeof schema>();
+      const w = await db.select().from(schema.membershipWaitlist).orderBy(desc(schema.membershipWaitlist.id)).limit(500);
+      const p = await db.select().from(schema.partners).orderBy(desc(schema.partners.id)).limit(500);
+      return {
+        reminders: w.map((r) => ({ id: r.id, fullName: r.fullName, email: r.email, phone: r.phone, city: r.city, note: r.note, createdAt: new Date(r.createdAt).getTime() })),
+        partners: p.map((r) => ({ id: r.id, orgName: r.orgName, partnerType: r.partnerType, servicesInterest: r.servicesInterest, contactName: r.contactName, email: r.email, phone: r.phone, city: r.city, message: r.message, status: r.status, createdAt: new Date(r.createdAt).getTime() })),
+      };
+    },
+  }),
   adminOverview: defineAction({
     description:
       "Returns the Center's full live operations overview — every count and total operations runs on — to STAFF ONLY: the caller must present the admin code, checked server-side; a wrong or missing code is refused and returns nothing. Personal registers (names, emails, phones, children's details) are never included — aggregate counts and totals only. The public page never calls this without the code (Founder, 2026-11-13).",

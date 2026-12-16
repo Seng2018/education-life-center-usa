@@ -1,5 +1,7 @@
 # Education Life Center USA — website & member system
 
+> **Free-services site (2026-12-15).** The public page is now a plain, fully free guide (`index.html`): a 6-question funds check run on the visitor's device, step-by-step "how to apply" guides with official links only (Trump Account, Dell $250, Oklahoma $250, Parental Choice Tax Credit, Oklahoma's Promise, Oklahoma 529, FAFSA, Head Start), free 529 open/withdrawal guides, free reminder sign-ups (`joinWaitlist`) and a partners & donors form (`registerPartner`), in 7 languages. No fees and no payment step anywhere. Staff page: `/admin.html` (admin code → reminder and partner contacts via the new `adminContacts` action). The older React member system in `src/client` stays in the repo for reference but is no longer built.
+
 The online system for **Education Life Center USA, LLC** (Oklahoma City), running on **Cloudflare Workers + D1** at **educationlifecenterusa.com**.
 
 > **Status: FORMATION MODE.** The membership waitlist is live and saving names. The $99→$149 guided 529 case door and the $199 Guided Withdrawal sittings are presented as *opening soon / in formation* and take no cases; **no fees are collected and no payment step is active** until the LLC is filed and its bank account exists. One flag (`FORMATION_MODE` in `src/server/actions.ts`) lifts the mode on opening day.

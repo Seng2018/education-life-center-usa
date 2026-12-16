@@ -11,5 +11,9 @@ export default defineConfig({
   build: {
     outDir: "dist",
     emptyOutDir: true,
+    // Free-services site (2026-12-15): two plain pages — the public free
+    // guide (index.html) and the staff page (admin.html). The older React
+    // app in src/client is kept in the repo for reference but not built.
+    rollupOptions: { input: { main: "index.html", admin: "admin.html" } },
   },
 });

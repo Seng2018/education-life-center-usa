@@ -1,20 +1,308 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
-    <meta name="color-scheme" content="light dark" />
-    <link rel="icon" href="/favicon.ico" sizes="48x48" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <title>Education Life Center USA</title>
-    <script src="/src/client/main.tsx" type="module"></script>
-  </head>
-  <body>
-    <div
-      data-generated-space-root=""
-      data-generated-space-slug="education-life-center-usa"
-    ></div>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Free help for families: find the education money your child can get and how to apply, step by step. 100% free. Not a government website.">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<title>Education Life Center USA · Free education money guide</title>
+<style>
+:root{--bg:#f7f9fc;--card:#fff;--ink:#14213d;--mute:#4f5d75;--line:#d9e1ec;--blue:#1d4ed8;--blue2:#163ea8;--gold:#f6c343;--goldink:#2a1d00;--ok:#0f7a45;--soon:#9a5b00}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1525;--card:#16203a;--ink:#eef2fb;--mute:#b4bfd4;--line:#2b3a5c;--blue:#8fb0ff;--blue2:#b7ccff;--ok:#5fd39a;--soon:#ffc56b}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Lao","Noto Sans Thai","Noto Sans Devanagari",sans-serif}
+a{color:var(--blue)}a:hover{color:var(--blue2)}
+.wrap{max-width:860px;margin:0 auto;padding:0 18px}
+header.top{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+header .row{display:flex;align-items:center;gap:10px;min-height:60px}
+.brand{display:flex;align-items:center;gap:9px;font-weight:800;margin-right:auto;text-decoration:none;color:var(--ink)}
+.brand img{width:34px;height:34px;border-radius:8px}
+.brand small{display:block;font-weight:600;color:var(--mute);font-size:12px;line-height:1.1}
+select,input,textarea{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+select:focus,input:focus,textarea:focus{outline:3px solid color-mix(in srgb,var(--blue) 35%,transparent);border-color:var(--blue)}
+#lng{width:auto;min-height:40px;padding:6px 8px}
+.free{background:var(--gold);color:var(--goldink);font-weight:800;text-align:center;padding:8px 12px;font-size:15px}
+.hero{padding:34px 0 18px}
+.hero h1{font-size:clamp(30px,6vw,46px);line-height:1.1;margin:0 0 12px;letter-spacing:-.01em}
+.hero p{color:var(--mute);margin:0 0 18px;font-size:18px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.pills li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:700}
+section{padding:22px 0}
+h2{font-size:26px;margin:0 0 6px;line-height:1.2}
+.sub{color:var(--mute);margin:0 0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+label.f{display:block;font-weight:700;margin:0 0 6px}
+.field{margin:0 0 14px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg label{flex:1 1 auto;min-width:90px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;gap:8px;align-items:center;cursor:pointer;min-height:44px;font-weight:600}
+.seg input{width:auto;min-height:0}
+.seg label:has(input:checked){border-color:var(--blue);background:color-mix(in srgb,var(--blue) 10%,var(--card))}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--blue);color:#fff;border:0;border-radius:12px;padding:12px 20px;font:inherit;font-weight:800;min-height:48px;cursor:pointer;text-decoration:none}
+@media (prefers-color-scheme:dark){.btn{color:#0e1525}}
+.btn:hover{filter:brightness(1.08)}.btn.ghost{background:transparent;color:var(--blue);border:1.5px solid var(--blue)}
+.prog{border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:0 0 12px;background:var(--card)}
+.prog h3{margin:0 0 4px;font-size:20px}
+.amt{font-weight:900;font-size:20px}
+.chip{display:inline-block;font-size:13px;font-weight:800;border-radius:999px;padding:3px 10px;margin:2px 0 8px}
+.c-open{background:color-mix(in srgb,var(--ok) 15%,transparent);color:var(--ok)}
+.c-soon{background:color-mix(in srgb,var(--soon) 15%,transparent);color:var(--soon)}
+.prog p{margin:0 0 8px}
+.prog ol{margin:6px 0 8px;padding-left:22px}.prog li{margin:5px 0}
+.docs{font-size:15px;color:var(--mute)}
+.go{font-weight:800;display:inline-flex;min-height:44px;align-items:center}
+details.g{border:1px solid var(--line);border-radius:16px;background:var(--card);margin:0 0 12px}
+details.g summary{cursor:pointer;font-weight:800;padding:16px 18px;min-height:48px;font-size:18px}
+details.g .in{padding:0 18px 16px}
+details.g ol{padding-left:22px}details.g li{margin:6px 0}
+.note{border-left:4px solid var(--gold);padding:8px 12px;background:color-mix(in srgb,var(--gold) 12%,transparent);border-radius:0 10px 10px 0;margin:10px 0}
+.ok{color:var(--ok);font-weight:800}.err{color:#c0392b;font-weight:700;min-height:1.2em}
+.checks label{display:flex;gap:10px;align-items:flex-start;margin:8px 0;font-weight:600;cursor:pointer}
+.checks input{width:auto;min-height:0;margin-top:5px}
+footer{border-top:1px solid var(--line);margin-top:24px;padding:22px 0 40px;color:var(--mute);font-size:14px}
+footer h3{font-size:16px;color:var(--ink);margin:14px 0 4px}
+#res{display:none}
+.hide{display:none}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap row">
+  <a class="brand" href="#top"><img src="/icon-192.png" alt="" width="34" height="34"><span>Education Life Center USA<small data-t="tag">Free help for families</small></span></a>
+  <label for="lng" class="hide">Language</label>
+  <select id="lng" aria-label="Language">
+    <option value="en">English</option><option value="es">Español</option><option value="zh">中文</option><option value="vi">Tiếng Việt</option><option value="lo">ລາວ</option><option value="th">ไทย</option><option value="hi">हिन्दी</option>
+  </select>
+</div></header>
+<div class="free" data-t="banner">100% free. No fees, ever. We are not a government website.</div>
+
+<main id="top" class="wrap">
+  <div class="hero">
+    <h1 data-t="h1">Find the education money your child can get, free</h1>
+    <p data-t="lead">Answer 6 quick questions. See every program your child may qualify for and exactly how to apply on the official sites, step by step. No fees, no sign-up needed.</p>
+    <ul class="pills"><li data-t="p1">Free, always</li><li data-t="p2">7 languages</li><li data-t="p3">Official links only</li><li data-t="p4">We never ask for SSNs</li></ul>
+  </div>
+
+  <section id="check" aria-labelledby="ch">
+    <h2 id="ch" data-t="ch">Free funds check</h2>
+    <p class="sub" data-t="ch_p">About one minute. Your answers stay on your phone.</p>
+    <form class="card" id="f">
+      <div class="grid">
+        <div class="field"><label class="f" for="by" data-t="q_by">Child's birth year</label><select id="by" required></select></div>
+        <div class="field"><label class="f" for="kids" data-t="q_kids">Children in your family</label><select id="kids"><option>1</option><option selected>2</option><option>3</option><option>4</option><option value="5">5+</option></select></div>
+      </div>
+      <div class="field"><span class="f" id="l_ssn" data-t="q_ssn" style="display:block;font-weight:700;margin-bottom:6px">Does your child have a Social Security number?</span>
+        <div class="seg" role="radiogroup" aria-labelledby="l_ssn"><label><input type="radio" name="ssn" value="1" checked><span data-t="yes">Yes</span></label><label><input type="radio" name="ssn" value="0"><span data-t="no">No</span></label></div></div>
+      <div class="field"><span class="f" id="l_ok" data-t="q_ok" style="display:block;font-weight:700;margin-bottom:6px">Do you live in Oklahoma?</span>
+        <div class="seg" role="radiogroup" aria-labelledby="l_ok"><label><input type="radio" name="ok" value="1" checked><span data-t="yes">Yes</span></label><label><input type="radio" name="ok" value="0"><span data-t="no">No</span></label></div></div>
+      <div class="grid">
+        <div class="field"><label class="f" for="school" data-t="q_school">School</label><select id="school"><option value="none" data-t="s_none">Not in school yet</option><option value="pub" data-t="s_pub">Public school</option><option value="priv" data-t="s_priv">Private school</option><option value="home" data-t="s_home">Homeschool</option></select></div>
+        <div class="field" id="gradeBox"><label class="f" for="grade" data-t="q_grade">Grade</label><select id="grade"></select></div>
+      </div>
+      <div class="field"><label class="f" for="inc" data-t="q_inc">Household income per year (about)</label><input id="inc" inputmode="numeric" placeholder="$45,000" autocomplete="off"></div>
+      <button class="btn" type="submit" data-t="see">See my free results</button>
+    </form>
+  </section>
+
+  <section id="res" aria-live="polite">
+    <h2 data-t="res_h">Your child's free results</h2>
+    <p class="sub" data-t="res_p">Based on your answers. Each program makes the final decision. Applying on the official sites is always free.</p>
+    <div id="list"></div>
+    <p><button class="btn ghost" type="button" id="again" data-t="again">Check another child</button></p>
+  </section>
+
+  <section id="g529" aria-labelledby="g529h">
+    <h2 id="g529h" data-t="g529_h">Free 529 guides</h2>
+    <p class="sub" data-t="g529_p">Oklahoma 529 is the state's college savings plan. Here is how to open one and how to use the money, step by step.</p>
+    <details class="g"><summary data-t="o_h">Open an Oklahoma 529 account</summary><div class="in"><ol id="o_list"></ol><a class="go" href="https://www.oklahoma529.com/open/" target="_blank" rel="noopener"><span data-t="o_go">Open on Oklahoma529.com</span> ↗</a></div></details>
+    <details class="g"><summary data-t="w_h">Use the money: request a withdrawal</summary><div class="in"><ol id="w_list"></ol><p class="note" data-t="w_note">A 529 has no loan feature, and no credit check is ever needed. It is your money; only the account owner can request it.</p><a class="go" href="https://www.oklahoma529.com/resources/faq/" target="_blank" rel="noopener"><span data-t="w_go">Oklahoma 529 questions and answers</span> ↗</a></div></details>
+  </section>
+
+  <section id="remind" aria-labelledby="rh">
+    <h2 id="rh" data-t="r_h">Free reminders</h2>
+    <p class="sub" data-t="r_p">Many programs open only a few weeks a year. We will email you when it is time. Free, and you can stop anytime.</p>
+    <form class="card" id="rf" novalidate>
+      <div class="grid">
+        <div class="field"><label class="f" for="rn" data-t="r_name">Your name</label><input id="rn" autocomplete="name" maxlength="120" required></div>
+        <div class="field"><label class="f" for="re" data-t="r_email">Email</label><input id="re" type="email" autocomplete="email" maxlength="160" required></div>
+        <div class="field"><label class="f" for="rp" data-t="r_phone">Mobile phone (optional)</label><input id="rp" type="tel" autocomplete="tel" maxlength="30"></div>
+        <div class="field"><label class="f" for="rc" data-t="r_city">City</label><input id="rc" autocomplete="address-level2" maxlength="80" value="Oklahoma City"></div>
+      </div>
+      <fieldset class="checks" style="border:0;padding:0;margin:0 0 12px"><legend class="f" style="font-weight:700" data-t="r_which">Remind me about</legend>
+        <label><input type="checkbox" name="rm" value="pctc" checked><span data-t="rm_pctc">Parental Choice Tax Credit (opens March 15, 2027)</span></label>
+        <label><input type="checkbox" name="rm" value="okst" checked><span data-t="rm_okst">Oklahoma $250 for Trump Accounts (expected early 2027)</span></label>
+        <label><input type="checkbox" name="rm" value="prom"><span data-t="rm_prom">Oklahoma's Promise (grades 8 to 11)</span></label>
+        <label><input type="checkbox" name="rm" value="fafsa"><span data-t="rm_fafsa">FAFSA for college</span></label>
+      </fieldset>
+      <p class="docs" data-t="r_priv">We use your contact only to send these reminders. We never sell it. See our privacy note below.</p>
+      <p class="err" id="rerr" role="alert"></p>
+      <button class="btn" type="submit" data-t="r_btn">Send me free reminders</button>
+      <p class="ok" id="rok" role="status"></p>
+    </form>
+  </section>
+
+  <section id="partners" aria-labelledby="ph">
+    <h2 id="ph" data-t="p_h">Partners and donors</h2>
+    <p class="sub" data-t="p_p">Schools, community groups, banks, employers and donors: help more families find the money they are owed. Tell us how you would like to help.</p>
+    <form class="card" id="pf" novalidate>
+      <div class="grid">
+        <div class="field"><label class="f" for="po" data-t="p_org">Organization (or your name, if you give as a person)</label><input id="po" maxlength="140" required></div>
+        <div class="field"><label class="f" for="pt" data-t="p_type">I am a</label><select id="pt"><option value="donor" data-t="pt_donor">Donor</option><option value="school" data-t="pt_school">School</option><option value="education_service" data-t="pt_edu">Community or education group</option><option value="bank_credit_union" data-t="pt_bank">Bank or credit union</option><option value="employer" data-t="pt_emp">Employer</option><option value="other" data-t="pt_other">Other</option></select></div>
+        <div class="field"><label class="f" for="pn" data-t="p_name">Contact name</label><input id="pn" autocomplete="name" maxlength="120" required></div>
+        <div class="field"><label class="f" for="pe" data-t="r_email">Email</label><input id="pe" type="email" autocomplete="email" maxlength="160" required></div>
+        <div class="field"><label class="f" for="pp" data-t="r_phone">Mobile phone (optional)</label><input id="pp" type="tel" autocomplete="tel" maxlength="30"></div>
+        <div class="field"><label class="f" for="pc" data-t="r_city">City</label><input id="pc" maxlength="80" value="Oklahoma City"></div>
+      </div>
+      <div class="field"><label class="f" for="pm" data-t="p_msg">How would you like to help?</label><textarea id="pm" rows="3" maxlength="1000"></textarea></div>
+      <p class="err" id="perr" role="alert"></p>
+      <button class="btn" type="submit" data-t="p_btn">Send</button>
+      <p class="ok" id="pok" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p><b>Education Life Center USA</b> · Oklahoma City · <a href="mailto:hello@educationlifecenterusa.com">hello@educationlifecenterusa.com</a></p>
+  <h3 data-t="ft_h1">Not a government website</h3>
+  <p data-t="ft_1">We are an independent, free information service. We are not part of, or endorsed by, any government agency, program or school. Every program decides on its own; we cannot promise approval. Always confirm rules on the official sites.</p>
+  <h3 data-t="ft_h2">Free, always</h3>
+  <p data-t="ft_2">We do not charge families. We never ask for a Social Security number, bank login or password. Anyone who asks you to pay to get free government money may be a scammer.</p>
+  <h3 data-t="ft_h3">Privacy</h3>
+  <p data-t="ft_3">The funds check runs on your device; your answers are not sent to us. If you ask for reminders or contact us as a partner, we keep your name and contact only for that, never sell it, and delete it when you ask. We count visits without cookies.</p>
+  <p data-t="ft_4">General information only, not legal, tax or investment advice. Rules shown as of December 2026.</p>
+</div></footer>
+
+<script>
+const $=id=>document.getElementById(id);
+const YEAR=new Date().getFullYear();
+const URL={trump:"https://trumpaccounts.gov",dell:"https://investamerica.org",okst:"https://oklahoma.gov/treasurer/trump-accounts.html",pctc:"https://oklahoma.gov/tax/individuals/parental-choice-tax-credit/pctc-taxpayers.html",prom:"https://www.okpromise.org",ok529:"https://www.oklahoma529.com/open/",fafsa:"https://studentaid.gov",hs:"https://headstart.gov",s529:"https://www.collegesavings.org"};
+const UI={
+en:{tag:"Free help for families",banner:"100% free. No fees, ever. We are not a government website.",h1:"Find the education money your child can get, free",lead:"Answer 6 quick questions. See every program your child may qualify for and exactly how to apply on the official sites, step by step. No fees, no sign-up needed.",p1:"Free, always",p2:"7 languages",p3:"Official links only",p4:"We never ask for SSNs",ch:"Free funds check",ch_p:"About one minute. Your answers stay on your phone.",q_by:"Child's birth year",q_kids:"Children in your family",q_ssn:"Does your child have a Social Security number?",yes:"Yes",no:"No",q_ok:"Do you live in Oklahoma?",q_school:"School",s_none:"Not in school yet",s_pub:"Public school",s_priv:"Private school",s_home:"Homeschool",q_grade:"Grade",q_inc:"Household income per year (about)",see:"See my free results",res_h:"Your child's free results",res_p:"Based on your answers. Each program makes the final decision. Applying on the official sites is always free.",again:"Check another child",open:"Open now",soon:"Coming soon",how:"How to apply, free",docs:"Have ready",offsite:"Official site",g529_h:"Free 529 guides",g529_p:"Oklahoma 529 is the state's college savings plan. Here is how to open one and how to use the money, step by step.",o_h:"Open an Oklahoma 529 account",o_go:"Open on Oklahoma529.com",w_h:"Use the money: request a withdrawal",w_note:"A 529 has no loan feature, and no credit check is ever needed. It is your money; only the account owner can request it.",w_go:"Oklahoma 529 questions and answers",r_h:"Free reminders",r_p:"Many programs open only a few weeks a year. We will email you when it is time. Free, and you can stop anytime.",r_name:"Your name",r_email:"Email",r_phone:"Mobile phone (optional)",r_city:"City",r_which:"Remind me about",rm_pctc:"Parental Choice Tax Credit (opens March 15, 2027)",rm_okst:"Oklahoma $250 for Trump Accounts (expected early 2027)",rm_prom:"Oklahoma's Promise (grades 8 to 11)",rm_fafsa:"FAFSA for college",r_priv:"We use your contact only to send these reminders. We never sell it. See our privacy note below.",r_btn:"Send me free reminders",r_ok:"Done! We will remind you. Thank you, {name}.",r_err:"Please enter your name and a valid email.",net_err:"Something went wrong. Please try again.",p_h:"Partners and donors",p_p:"Schools, community groups, banks, employers and donors: help more families find the money they are owed. Tell us how you would like to help.",p_org:"Organization (or your name, if you give as a person)",p_type:"I am a",pt_donor:"Donor",pt_school:"School",pt_edu:"Community or education group",pt_bank:"Bank or credit union",pt_emp:"Employer",pt_other:"Other",p_name:"Contact name",p_msg:"How would you like to help?",p_btn:"Send",p_ok:"Thank you! We will contact you soon.",p_err:"Please fill in the organization, your name and a valid email.",ft_h1:"Not a government website",ft_1:"We are an independent, free information service. We are not part of, or endorsed by, any government agency, program or school. Every program decides on its own; we cannot promise approval. Always confirm rules on the official sites.",ft_h2:"Free, always",ft_2:"We do not charge families. We never ask for a Social Security number, bank login or password. Anyone who asks you to pay to get free government money may be a scammer.",ft_h3:"Privacy",ft_3:"The funds check runs on your device; your answers are not sent to us. If you ask for reminders or contact us as a partner, we keep your name and contact only for that, never sell it, and delete it when you ask. We count visits without cookies.",ft_4:"General information only, not legal, tax or investment advice. Rules shown as of December 2026.",yr:"/yr",gr:"Grade",k:"Kindergarten",none:"No program matched your answers right now. Try the free reminders below, or check another child."},
+es:{tag:"Ayuda gratis para familias",banner:"100% gratis. Sin cargos, nunca. No somos un sitio del gobierno.",h1:"Encuentre el dinero para la educación de su hijo, gratis",lead:"Responda 6 preguntas rápidas. Vea cada programa para el que su hijo podría calificar y cómo solicitar en los sitios oficiales, paso a paso. Sin cargos y sin registrarse.",p1:"Gratis, siempre",p2:"7 idiomas",p3:"Solo enlaces oficiales",p4:"Nunca pedimos el SSN",ch:"Revisión gratis de fondos",ch_p:"Cerca de un minuto. Sus respuestas se quedan en su teléfono.",q_by:"Año de nacimiento del niño",q_kids:"Hijos en su familia",q_ssn:"¿Su hijo tiene número de Seguro Social?",yes:"Sí",no:"No",q_ok:"¿Vive en Oklahoma?",q_school:"Escuela",s_none:"Aún no va a la escuela",s_pub:"Escuela pública",s_priv:"Escuela privada",s_home:"Educación en casa",q_grade:"Grado",q_inc:"Ingreso del hogar por año (aprox.)",see:"Ver mis resultados gratis",res_h:"Resultados gratis de su hijo",res_p:"Según sus respuestas. Cada programa toma la decisión final. Solicitar en los sitios oficiales siempre es gratis.",again:"Revisar otro hijo",open:"Abierto ahora",soon:"Próximamente",how:"Cómo solicitar, gratis",docs:"Tenga listo",offsite:"Sitio oficial",g529_h:"Guías 529 gratis",g529_p:"Oklahoma 529 es el plan estatal de ahorro para la universidad. Así se abre una cuenta y así se usa el dinero, paso a paso.",o_h:"Abrir una cuenta Oklahoma 529",o_go:"Abrir en Oklahoma529.com",w_h:"Usar el dinero: pedir un retiro",w_note:"Un 529 no tiene préstamos y nunca necesita revisión de crédito. Es su dinero; solo el dueño de la cuenta puede pedirlo.",w_go:"Preguntas y respuestas de Oklahoma 529",r_h:"Recordatorios gratis",r_p:"Muchos programas abren solo unas semanas al año. Le enviaremos un correo cuando sea el momento. Gratis, y puede cancelar cuando quiera.",r_name:"Su nombre",r_email:"Correo electrónico",r_phone:"Celular (opcional)",r_city:"Ciudad",r_which:"Recuérdenme sobre",rm_pctc:"Crédito Fiscal Parental Choice (abre el 15 de marzo de 2027)",rm_okst:"$250 de Oklahoma para Cuentas Trump (a inicios de 2027)",rm_prom:"Oklahoma's Promise (grados 8 a 11)",rm_fafsa:"FAFSA para la universidad",r_priv:"Usamos su contacto solo para estos recordatorios. Nunca lo vendemos. Vea la nota de privacidad abajo.",r_btn:"Enviarme recordatorios gratis",r_ok:"¡Listo! Le recordaremos. Gracias, {name}.",r_err:"Escriba su nombre y un correo válido.",net_err:"Algo salió mal. Inténtelo de nuevo.",p_h:"Socios y donantes",p_p:"Escuelas, grupos comunitarios, bancos, empleadores y donantes: ayuden a más familias a encontrar el dinero que les corresponde. Díganos cómo quiere ayudar.",p_org:"Organización (o su nombre, si dona como persona)",p_type:"Soy",pt_donor:"Donante",pt_school:"Escuela",pt_edu:"Grupo comunitario o educativo",pt_bank:"Banco o cooperativa",pt_emp:"Empleador",pt_other:"Otro",p_name:"Nombre de contacto",p_msg:"¿Cómo le gustaría ayudar?",p_btn:"Enviar",p_ok:"¡Gracias! Le contactaremos pronto.",p_err:"Complete la organización, su nombre y un correo válido.",ft_h1:"No es un sitio del gobierno",ft_1:"Somos un servicio de información independiente y gratuito. No somos parte de ninguna agencia, programa o escuela del gobierno ni estamos respaldados por ellos. Cada programa decide por su cuenta; no podemos prometer la aprobación. Confirme siempre las reglas en los sitios oficiales.",ft_h2:"Gratis, siempre",ft_2:"No cobramos a las familias. Nunca pedimos número de Seguro Social, acceso bancario ni contraseñas. Quien le pida pagar para recibir dinero gratis del gobierno puede ser un estafador.",ft_h3:"Privacidad",ft_3:"La revisión de fondos se hace en su dispositivo; sus respuestas no se nos envían. Si pide recordatorios o nos contacta como socio, guardamos su nombre y contacto solo para eso, nunca los vendemos y los borramos cuando lo pida. Contamos visitas sin cookies.",ft_4:"Solo información general, no es asesoría legal, fiscal ni de inversión. Reglas vigentes a diciembre de 2026.",yr:"/año",gr:"Grado",k:"Kínder",none:"Ningún programa coincide con sus respuestas por ahora. Pida recordatorios gratis abajo o revise otro hijo."},
+lo:{tag:"ຊ່ວຍເຫຼືອຄອບຄົວຟຣີ",banner:"ຟຣີ 100%. ບໍ່ມີຄ່າທຳນຽມ ຕະຫຼອດໄປ. ພວກເຮົາບໍ່ແມ່ນເວັບໄຊຂອງລັດຖະບານ.",h1:"ຊອກຫາເງິນທຶນການສຶກສາທີ່ລູກທ່ານໄດ້ຮັບ, ຟຣີ",lead:"ຕອບ 6 ຄຳຖາມສັ້ນໆ. ເບິ່ງທຸກໂຄງການທີ່ລູກທ່ານອາດມີສິດ ແລະ ວິທີສະໝັກຢູ່ເວັບໄຊທາງການ ເທື່ອລະຂັ້ນ. ບໍ່ມີຄ່າທຳນຽມ, ບໍ່ຕ້ອງລົງທະບຽນ.",p1:"ຟຣີ ສະເໝີ",p2:"7 ພາສາ",p3:"ລິ້ງທາງການເທົ່ານັ້ນ",p4:"ບໍ່ຂໍເລກ SSN",ch:"ກວດທຶນຟຣີ",ch_p:"ປະມານ 1 ນາທີ. ຄຳຕອບຂອງທ່ານຢູ່ໃນໂທລະສັບທ່ານເທົ່ານັ້ນ.",q_by:"ປີເກີດຂອງລູກ",q_kids:"ຈຳນວນລູກໃນຄອບຄົວ",q_ssn:"ລູກທ່ານມີເລກປະກັນສັງຄົມ (SSN) ບໍ?",yes:"ມີ / ແມ່ນ",no:"ບໍ່",q_ok:"ທ່ານອາໄສຢູ່ລັດໂອກລາໂຮມາບໍ?",q_school:"ໂຮງຮຽນ",s_none:"ຍັງບໍ່ທັນເຂົ້າໂຮງຮຽນ",s_pub:"ໂຮງຮຽນລັດ",s_priv:"ໂຮງຮຽນເອກະຊົນ",s_home:"ຮຽນຢູ່ເຮືອນ",q_grade:"ຊັ້ນຮຽນ",q_inc:"ລາຍໄດ້ຄອບຄົວຕໍ່ປີ (ປະມານ)",see:"ເບິ່ງຜົນຟຣີ",res_h:"ຜົນການກວດຟຣີຂອງລູກທ່ານ",res_p:"ອີງຕາມຄຳຕອບຂອງທ່ານ. ແຕ່ລະໂຄງການເປັນຜູ້ຕັດສິນສຸດທ້າຍ. ການສະໝັກຢູ່ເວັບໄຊທາງການແມ່ນຟຣີສະເໝີ.",again:"ກວດລູກຄົນອື່ນ",open:"ເປີດແລ້ວ",soon:"ຈະເປີດໄວໆນີ້",how:"ວິທີສະໝັກ, ຟຣີ",docs:"ກຽມໄວ້",offsite:"ເວັບໄຊທາງການ",g529_h:"ຄູ່ມື 529 ຟຣີ",g529_p:"Oklahoma 529 ແມ່ນແຜນເງິນອອມເພື່ອການສຶກສາຂອງລັດ. ນີ້ແມ່ນວິທີເປີດບັນຊີ ແລະ ວິທີໃຊ້ເງິນ ເທື່ອລະຂັ້ນ.",o_h:"ເປີດບັນຊີ Oklahoma 529",o_go:"ເປີດຢູ່ Oklahoma529.com",w_h:"ໃຊ້ເງິນ: ຂໍຖອນເງິນ",w_note:"ບັນຊີ 529 ບໍ່ມີການກູ້ຢືມ ແລະ ບໍ່ຕ້ອງກວດເຄຣດິດ. ເປັນເງິນຂອງທ່ານ; ມີແຕ່ເຈົ້າຂອງບັນຊີເທົ່ານັ້ນທີ່ຂໍຖອນໄດ້.",w_go:"ຄຳຖາມ-ຄຳຕອບ Oklahoma 529",r_h:"ແຈ້ງເຕືອນຟຣີ",r_p:"ຫຼາຍໂຄງການເປີດພຽງບໍ່ເທົ່າໃດອາທິດຕໍ່ປີ. ພວກເຮົາຈະສົ່ງອີເມວບອກທ່ານເມື່ອເຖິງເວລາ. ຟຣີ ແລະ ຢຸດໄດ້ທຸກເວລາ.",r_name:"ຊື່ຂອງທ່ານ",r_email:"ອີເມວ",r_phone:"ເບີໂທມືຖື (ບໍ່ບັງຄັບ)",r_city:"ເມືອງ",r_which:"ແຈ້ງເຕືອນຂ້ອຍກ່ຽວກັບ",rm_pctc:"Parental Choice Tax Credit (ເປີດ 15 ມີນາ 2027)",rm_okst:"ເງິນ $250 ຂອງໂອກລາໂຮມາ ສຳລັບບັນຊີ Trump (ຄາດວ່າຕົ້ນປີ 2027)",rm_prom:"Oklahoma's Promise (ຊັ້ນ 8 ຫາ 11)",rm_fafsa:"FAFSA ສຳລັບມະຫາວິທະຍາໄລ",r_priv:"ພວກເຮົາໃຊ້ຂໍ້ມູນຕິດຕໍ່ຂອງທ່ານເພື່ອສົ່ງແຈ້ງເຕືອນເທົ່ານັ້ນ. ບໍ່ຂາຍໃຫ້ໃຜ. ເບິ່ງນະໂຍບາຍຄວາມເປັນສ່ວນຕົວຂ້າງລຸ່ມ.",r_btn:"ສົ່ງແຈ້ງເຕືອນຟຣີໃຫ້ຂ້ອຍ",r_ok:"ສຳເລັດ! ພວກເຮົາຈະແຈ້ງເຕືອນທ່ານ. ຂອບໃຈ, {name}.",r_err:"ກະລຸນາໃສ່ຊື່ ແລະ ອີເມວທີ່ຖືກຕ້ອງ.",net_err:"ມີບາງຢ່າງຜິດພາດ. ກະລຸນາລອງໃໝ່.",p_h:"ຄູ່ຮ່ວມງານ ແລະ ຜູ້ບໍລິຈາກ",p_p:"ໂຮງຮຽນ, ກຸ່ມຊຸມຊົນ, ທະນາຄານ, ນາຍຈ້າງ ແລະ ຜູ້ບໍລິຈາກ: ຊ່ວຍໃຫ້ຫຼາຍຄອບຄົວໄດ້ຮັບເງິນທີ່ເຂົາຄວນໄດ້. ບອກພວກເຮົາວ່າທ່ານຢາກຊ່ວຍແນວໃດ.",p_org:"ອົງກອນ (ຫຼື ຊື່ຂອງທ່ານ ຖ້າບໍລິຈາກເປັນບຸກຄົນ)",p_type:"ຂ້ອຍແມ່ນ",pt_donor:"ຜູ້ບໍລິຈາກ",pt_school:"ໂຮງຮຽນ",pt_edu:"ກຸ່ມຊຸມຊົນ ຫຼື ການສຶກສາ",pt_bank:"ທະນາຄານ ຫຼື ສະຫະກອນສິນເຊື່ອ",pt_emp:"ນາຍຈ້າງ",pt_other:"ອື່ນໆ",p_name:"ຊື່ຜູ້ຕິດຕໍ່",p_msg:"ທ່ານຢາກຊ່ວຍແນວໃດ?",p_btn:"ສົ່ງ",p_ok:"ຂອບໃຈ! ພວກເຮົາຈະຕິດຕໍ່ທ່ານໄວໆນີ້.",p_err:"ກະລຸນາໃສ່ອົງກອນ, ຊື່ ແລະ ອີເມວທີ່ຖືກຕ້ອງ.",ft_h1:"ບໍ່ແມ່ນເວັບໄຊຂອງລັດຖະບານ",ft_1:"ພວກເຮົາເປັນບໍລິການຂໍ້ມູນອິດສະຫຼະ ແລະ ຟຣີ. ບໍ່ແມ່ນສ່ວນໜຶ່ງຂອງ ຫຼື ໄດ້ຮັບການຮັບຮອງຈາກໜ່ວຍງານລັດ, ໂຄງການ ຫຼື ໂຮງຮຽນໃດ. ແຕ່ລະໂຄງການຕັດສິນເອງ; ພວກເຮົາບໍ່ສາມາດສັນຍາການອະນຸມັດໄດ້. ກວດເງື່ອນໄຂຢູ່ເວັບໄຊທາງການສະເໝີ.",ft_h2:"ຟຣີ ສະເໝີ",ft_2:"ພວກເຮົາບໍ່ເກັບເງິນຈາກຄອບຄົວ. ບໍ່ເຄີຍຂໍເລກປະກັນສັງຄົມ, ການເຂົ້າບັນຊີທະນາຄານ ຫຼື ລະຫັດຜ່ານ. ໃຜກໍຕາມທີ່ຂໍໃຫ້ທ່ານຈ່າຍເງິນເພື່ອຮັບເງິນຟຣີຈາກລັດຖະບານ ອາດເປັນມິດສາຈີບ.",ft_h3:"ຄວາມເປັນສ່ວນຕົວ",ft_3:"ການກວດທຶນເຮັດຢູ່ໃນອຸປະກອນຂອງທ່ານ; ຄຳຕອບບໍ່ຖືກສົ່ງມາຫາພວກເຮົາ. ຖ້າທ່ານຂໍແຈ້ງເຕືອນ ຫຼື ຕິດຕໍ່ເປັນຄູ່ຮ່ວມງານ, ພວກເຮົາເກັບຊື່ ແລະ ຂໍ້ມູນຕິດຕໍ່ສະເພາະເພື່ອການນັ້ນ, ບໍ່ຂາຍ ແລະ ລຶບເມື່ອທ່ານຂໍ. ພວກເຮົານັບຜູ້ເຂົ້າຊົມໂດຍບໍ່ໃຊ້ຄຸກກີ້.",ft_4:"ເປັນຂໍ້ມູນທົ່ວໄປເທົ່ານັ້ນ, ບໍ່ແມ່ນຄຳແນະນຳດ້ານກົດໝາຍ, ພາສີ ຫຼື ການລົງທຶນ. ເງື່ອນໄຂເປັນຂໍ້ມູນເດືອນທັນວາ 2026.",yr:"/ປີ",gr:"ຊັ້ນ",k:"ອະນຸບານ",none:"ຕອນນີ້ຍັງບໍ່ມີໂຄງການທີ່ກົງກັບຄຳຕອບຂອງທ່ານ. ຂໍແຈ້ງເຕືອນຟຣີຂ້າງລຸ່ມ ຫຼື ກວດລູກຄົນອື່ນ."},
+zh:{tag:"为家庭提供免费帮助",banner:"100%免费，永不收费。我们不是政府网站。",h1:"免费查找您孩子能获得的教育资金",lead:"回答6个简单问题，查看孩子可能符合条件的所有项目，以及如何在官方网站一步步申请。免费，无需注册。",p1:"永远免费",p2:"7种语言",p3:"只用官方链接",p4:"绝不索要SSN",ch:"免费资金检查",ch_p:"大约一分钟。您的回答只保存在您的手机上。",q_by:"孩子出生年份",q_kids:"家中孩子数量",q_ssn:"您的孩子有社会安全号码吗？",yes:"有/是",no:"没有/否",q_ok:"您住在俄克拉荷马州吗？",q_school:"学校",s_none:"还没上学",s_pub:"公立学校",s_priv:"私立学校",s_home:"在家上学",q_grade:"年级",q_inc:"家庭年收入（大约）",see:"查看免费结果",res_h:"孩子的免费结果",res_p:"根据您的回答。最终由各项目决定。在官方网站申请永远免费。",again:"检查另一个孩子",open:"现已开放",soon:"即将开放",how:"免费申请步骤",docs:"准备好",offsite:"官方网站",g529_h:"免费529指南",g529_p:"Oklahoma 529是州立大学储蓄计划。以下是开户和使用资金的步骤。",o_h:"开设Oklahoma 529账户",o_go:"在Oklahoma529.com开户",w_h:"使用资金：申请取款",w_note:"529没有贷款功能，也不需要信用检查。这是您的钱，只有账户所有人可以申请取款。",w_go:"Oklahoma 529常见问题",r_h:"免费提醒",r_p:"许多项目每年只开放几周。到时我们会发邮件提醒您。免费，可随时取消。",r_name:"您的姓名",r_email:"电子邮箱",r_phone:"手机（可选）",r_city:"城市",r_which:"提醒我关于",rm_pctc:"Parental Choice税收抵免（2027年3月15日开放）",rm_okst:"俄州为Trump账户提供的$250（预计2027年初）",rm_prom:"Oklahoma's Promise（8至11年级）",rm_fafsa:"大学FAFSA",r_priv:"我们只用您的联系方式发送提醒，绝不出售。请见下方隐私说明。",r_btn:"给我发免费提醒",r_ok:"完成！我们会提醒您。谢谢，{name}。",r_err:"请输入姓名和有效邮箱。",net_err:"出了点问题，请重试。",p_h:"合作伙伴和捐赠者",p_p:"学校、社区团体、银行、雇主和捐赠者：帮助更多家庭找到应得的资金。告诉我们您想如何帮忙。",p_org:"机构（个人捐赠请填您的姓名）",p_type:"我是",pt_donor:"捐赠者",pt_school:"学校",pt_edu:"社区或教育团体",pt_bank:"银行或信用社",pt_emp:"雇主",pt_other:"其他",p_name:"联系人姓名",p_msg:"您想如何帮忙？",p_btn:"发送",p_ok:"谢谢！我们会尽快联系您。",p_err:"请填写机构、姓名和有效邮箱。",ft_h1:"不是政府网站",ft_1:"我们是独立的免费信息服务，不属于任何政府机构、项目或学校，也未获其认可。各项目自行决定，我们无法保证获批。请务必在官方网站确认规则。",ft_h2:"永远免费",ft_2:"我们不向家庭收费，绝不索要社会安全号码、银行登录或密码。任何要求您付费才能领取免费政府资金的人都可能是骗子。",ft_h3:"隐私",ft_3:"资金检查在您的设备上进行，您的回答不会发给我们。如果您申请提醒或以合作伙伴身份联系我们，我们只为此保存您的姓名和联系方式，绝不出售，并按您的要求删除。我们统计访问量不使用cookie。",ft_4:"仅为一般信息，不构成法律、税务或投资建议。规则截至2026年12月。",yr:"/年",gr:"年级",k:"幼儿园",none:"目前没有与您的回答匹配的项目。请在下方订阅免费提醒，或检查另一个孩子。"},
+vi:{tag:"Hỗ trợ miễn phí cho gia đình",banner:"Miễn phí 100%. Không bao giờ thu phí. Chúng tôi không phải trang web chính phủ.",h1:"Tìm tiền học cho con bạn, miễn phí",lead:"Trả lời 6 câu hỏi nhanh. Xem mọi chương trình con bạn có thể đủ điều kiện và cách đăng ký trên trang chính thức, từng bước. Miễn phí, không cần đăng ký.",p1:"Luôn miễn phí",p2:"7 ngôn ngữ",p3:"Chỉ liên kết chính thức",p4:"Không bao giờ hỏi SSN",ch:"Kiểm tra quỹ miễn phí",ch_p:"Khoảng một phút. Câu trả lời chỉ lưu trên điện thoại của bạn.",q_by:"Năm sinh của con",q_kids:"Số con trong gia đình",q_ssn:"Con bạn có số An sinh Xã hội không?",yes:"Có",no:"Không",q_ok:"Bạn sống ở Oklahoma?",q_school:"Trường học",s_none:"Chưa đi học",s_pub:"Trường công",s_priv:"Trường tư",s_home:"Học tại nhà",q_grade:"Lớp",q_inc:"Thu nhập gia đình mỗi năm (khoảng)",see:"Xem kết quả miễn phí",res_h:"Kết quả miễn phí của con bạn",res_p:"Dựa trên câu trả lời của bạn. Mỗi chương trình quyết định cuối cùng. Đăng ký trên trang chính thức luôn miễn phí.",again:"Kiểm tra cho con khác",open:"Đang mở",soon:"Sắp mở",how:"Cách đăng ký, miễn phí",docs:"Chuẩn bị sẵn",offsite:"Trang chính thức",g529_h:"Hướng dẫn 529 miễn phí",g529_p:"Oklahoma 529 là kế hoạch tiết kiệm đại học của tiểu bang. Đây là cách mở tài khoản và dùng tiền, từng bước.",o_h:"Mở tài khoản Oklahoma 529",o_go:"Mở tại Oklahoma529.com",w_h:"Dùng tiền: yêu cầu rút tiền",w_note:"Tài khoản 529 không có tính năng vay và không cần kiểm tra tín dụng. Đó là tiền của bạn; chỉ chủ tài khoản mới yêu cầu rút được.",w_go:"Hỏi đáp Oklahoma 529",r_h:"Nhắc nhở miễn phí",r_p:"Nhiều chương trình chỉ mở vài tuần mỗi năm. Chúng tôi sẽ email cho bạn khi đến lúc. Miễn phí, hủy bất cứ lúc nào.",r_name:"Tên của bạn",r_email:"Email",r_phone:"Số điện thoại (không bắt buộc)",r_city:"Thành phố",r_which:"Nhắc tôi về",rm_pctc:"Tín dụng thuế Parental Choice (mở ngày 15/3/2027)",rm_okst:"$250 của Oklahoma cho Tài khoản Trump (dự kiến đầu 2027)",rm_prom:"Oklahoma's Promise (lớp 8 đến 11)",rm_fafsa:"FAFSA cho đại học",r_priv:"Chúng tôi chỉ dùng thông tin liên hệ để gửi nhắc nhở, không bao giờ bán. Xem ghi chú quyền riêng tư bên dưới.",r_btn:"Gửi nhắc nhở miễn phí cho tôi",r_ok:"Xong! Chúng tôi sẽ nhắc bạn. Cảm ơn, {name}.",r_err:"Vui lòng nhập tên và email hợp lệ.",net_err:"Có lỗi xảy ra. Vui lòng thử lại.",p_h:"Đối tác và nhà tài trợ",p_p:"Trường học, nhóm cộng đồng, ngân hàng, chủ lao động và nhà tài trợ: giúp nhiều gia đình tìm được khoản tiền họ xứng đáng nhận. Hãy cho chúng tôi biết bạn muốn giúp thế nào.",p_org:"Tổ chức (hoặc tên bạn nếu tài trợ cá nhân)",p_type:"Tôi là",pt_donor:"Nhà tài trợ",pt_school:"Trường học",pt_edu:"Nhóm cộng đồng hoặc giáo dục",pt_bank:"Ngân hàng hoặc hợp tác xã tín dụng",pt_emp:"Chủ lao động",pt_other:"Khác",p_name:"Tên người liên hệ",p_msg:"Bạn muốn giúp như thế nào?",p_btn:"Gửi",p_ok:"Cảm ơn! Chúng tôi sẽ sớm liên hệ.",p_err:"Vui lòng điền tổ chức, tên và email hợp lệ.",ft_h1:"Không phải trang web chính phủ",ft_1:"Chúng tôi là dịch vụ thông tin độc lập và miễn phí, không thuộc và không được bất kỳ cơ quan, chương trình hay trường học nào của chính phủ bảo trợ. Mỗi chương trình tự quyết định; chúng tôi không thể hứa được chấp thuận. Hãy luôn xác nhận quy định trên trang chính thức.",ft_h2:"Luôn miễn phí",ft_2:"Chúng tôi không thu phí gia đình. Không bao giờ hỏi số An sinh Xã hội, đăng nhập ngân hàng hay mật khẩu. Ai bắt bạn trả tiền để nhận tiền miễn phí của chính phủ có thể là kẻ lừa đảo.",ft_h3:"Quyền riêng tư",ft_3:"Việc kiểm tra quỹ chạy trên thiết bị của bạn; câu trả lời không được gửi cho chúng tôi. Nếu bạn đăng ký nhắc nhở hoặc liên hệ làm đối tác, chúng tôi chỉ giữ tên và thông tin liên hệ cho việc đó, không bán và xóa khi bạn yêu cầu. Chúng tôi đếm lượt truy cập không dùng cookie.",ft_4:"Chỉ là thông tin chung, không phải tư vấn pháp lý, thuế hay đầu tư. Quy định tính đến tháng 12/2026.",yr:"/năm",gr:"Lớp",k:"Mẫu giáo",none:"Hiện chưa có chương trình nào khớp với câu trả lời. Hãy đăng ký nhắc nhở miễn phí bên dưới hoặc kiểm tra cho con khác."},
+th:{tag:"ช่วยเหลือครอบครัวฟรี",banner:"ฟรี 100% ไม่มีค่าธรรมเนียมตลอดไป เราไม่ใช่เว็บไซต์รัฐบาล",h1:"ค้นหาเงินทุนการศึกษาที่ลูกของคุณได้รับ ฟรี",lead:"ตอบ 6 คำถามสั้น ๆ ดูทุกโครงการที่ลูกของคุณอาจมีสิทธิ์ และวิธีสมัครบนเว็บไซต์ทางการทีละขั้นตอน ฟรี ไม่ต้องลงทะเบียน",p1:"ฟรีเสมอ",p2:"7 ภาษา",p3:"ลิงก์ทางการเท่านั้น",p4:"ไม่ขอเลข SSN",ch:"ตรวจสิทธิ์ทุนฟรี",ch_p:"ประมาณหนึ่งนาที คำตอบของคุณอยู่ในโทรศัพท์ของคุณเท่านั้น",q_by:"ปีเกิดของลูก",q_kids:"จำนวนลูกในครอบครัว",q_ssn:"ลูกของคุณมีหมายเลขประกันสังคมไหม?",yes:"มี/ใช่",no:"ไม่",q_ok:"คุณอาศัยอยู่ในโอคลาโฮมาไหม?",q_school:"โรงเรียน",s_none:"ยังไม่เข้าเรียน",s_pub:"โรงเรียนรัฐ",s_priv:"โรงเรียนเอกชน",s_home:"เรียนที่บ้าน",q_grade:"ชั้นเรียน",q_inc:"รายได้ครอบครัวต่อปี (โดยประมาณ)",see:"ดูผลฟรี",res_h:"ผลตรวจฟรีของลูกคุณ",res_p:"อ้างอิงจากคำตอบของคุณ แต่ละโครงการเป็นผู้ตัดสินขั้นสุดท้าย การสมัครบนเว็บไซต์ทางการฟรีเสมอ",again:"ตรวจลูกคนอื่น",open:"เปิดแล้ว",soon:"เร็ว ๆ นี้",how:"วิธีสมัคร ฟรี",docs:"เตรียมไว้",offsite:"เว็บไซต์ทางการ",g529_h:"คู่มือ 529 ฟรี",g529_p:"Oklahoma 529 คือแผนออมเพื่อการศึกษาของรัฐ นี่คือวิธีเปิดบัญชีและใช้เงินทีละขั้นตอน",o_h:"เปิดบัญชี Oklahoma 529",o_go:"เปิดที่ Oklahoma529.com",w_h:"ใช้เงิน: ขอถอนเงิน",w_note:"บัญชี 529 ไม่มีการกู้ยืม และไม่ต้องตรวจเครดิต เป็นเงินของคุณ เจ้าของบัญชีเท่านั้นที่ขอถอนได้",w_go:"คำถามที่พบบ่อย Oklahoma 529",r_h:"แจ้งเตือนฟรี",r_p:"หลายโครงการเปิดเพียงไม่กี่สัปดาห์ต่อปี เราจะส่งอีเมลบอกเมื่อถึงเวลา ฟรี ยกเลิกได้ทุกเมื่อ",r_name:"ชื่อของคุณ",r_email:"อีเมล",r_phone:"เบอร์มือถือ (ไม่บังคับ)",r_city:"เมือง",r_which:"แจ้งเตือนเรื่อง",rm_pctc:"Parental Choice Tax Credit (เปิด 15 มีนาคม 2027)",rm_okst:"เงิน $250 ของโอคลาโฮมาสำหรับบัญชี Trump (คาดว่าต้นปี 2027)",rm_prom:"Oklahoma's Promise (ชั้น 8 ถึง 11)",rm_fafsa:"FAFSA สำหรับมหาวิทยาลัย",r_priv:"เราใช้ข้อมูลติดต่อเพื่อส่งแจ้งเตือนเท่านั้น ไม่ขาย ดูหมายเหตุความเป็นส่วนตัวด้านล่าง",r_btn:"ส่งแจ้งเตือนฟรีให้ฉัน",r_ok:"เรียบร้อย! เราจะแจ้งเตือนคุณ ขอบคุณ {name}",r_err:"กรุณากรอกชื่อและอีเมลที่ถูกต้อง",net_err:"เกิดข้อผิดพลาด กรุณาลองใหม่",p_h:"พันธมิตรและผู้บริจาค",p_p:"โรงเรียน กลุ่มชุมชน ธนาคาร นายจ้าง และผู้บริจาค: ช่วยให้หลายครอบครัวได้รับเงินที่ควรได้ บอกเราว่าคุณอยากช่วยอย่างไร",p_org:"องค์กร (หรือชื่อคุณ หากบริจาคในนามบุคคล)",p_type:"ฉันเป็น",pt_donor:"ผู้บริจาค",pt_school:"โรงเรียน",pt_edu:"กลุ่มชุมชนหรือการศึกษา",pt_bank:"ธนาคารหรือสหกรณ์",pt_emp:"นายจ้าง",pt_other:"อื่น ๆ",p_name:"ชื่อผู้ติดต่อ",p_msg:"คุณอยากช่วยอย่างไร?",p_btn:"ส่ง",p_ok:"ขอบคุณ! เราจะติดต่อกลับเร็ว ๆ นี้",p_err:"กรุณากรอกองค์กร ชื่อ และอีเมลที่ถูกต้อง",ft_h1:"ไม่ใช่เว็บไซต์รัฐบาล",ft_1:"เราเป็นบริการข้อมูลอิสระและฟรี ไม่ได้เป็นส่วนหนึ่งหรือได้รับการรับรองจากหน่วยงานรัฐ โครงการ หรือโรงเรียนใด แต่ละโครงการตัดสินเอง เราไม่สามารถสัญญาการอนุมัติได้ โปรดตรวจสอบกฎบนเว็บไซต์ทางการเสมอ",ft_h2:"ฟรีเสมอ",ft_2:"เราไม่เก็บเงินจากครอบครัว ไม่เคยขอหมายเลขประกันสังคม การเข้าธนาคาร หรือรหัสผ่าน ใครก็ตามที่ให้คุณจ่ายเงินเพื่อรับเงินฟรีจากรัฐอาจเป็นมิจฉาชีพ",ft_h3:"ความเป็นส่วนตัว",ft_3:"การตรวจสิทธิ์ทำงานบนอุปกรณ์ของคุณ คำตอบไม่ถูกส่งมาหาเรา หากคุณขอแจ้งเตือนหรือติดต่อเป็นพันธมิตร เราเก็บชื่อและข้อมูลติดต่อเพื่อการนั้นเท่านั้น ไม่ขาย และลบเมื่อคุณขอ เรานับผู้เข้าชมโดยไม่ใช้คุกกี้",ft_4:"ข้อมูลทั่วไปเท่านั้น ไม่ใช่คำแนะนำด้านกฎหมาย ภาษี หรือการลงทุน ข้อกำหนด ณ ธันวาคม 2026",yr:"/ปี",gr:"ชั้น",k:"อนุบาล",none:"ตอนนี้ยังไม่มีโครงการที่ตรงกับคำตอบของคุณ สมัครรับแจ้งเตือนฟรีด้านล่าง หรือตรวจลูกคนอื่น"},
+hi:{tag:"परिवारों के लिए मुफ़्त मदद",banner:"100% मुफ़्त। कभी कोई शुल्क नहीं। हम सरकारी वेबसाइट नहीं हैं।",h1:"अपने बच्चे की पढ़ाई के लिए मिलने वाला पैसा खोजें, मुफ़्त",lead:"6 छोटे सवालों के जवाब दें। देखें आपका बच्चा किन कार्यक्रमों के लिए पात्र हो सकता है और आधिकारिक वेबसाइटों पर कदम-दर-कदम कैसे आवेदन करें। मुफ़्त, कोई साइन-अप नहीं।",p1:"हमेशा मुफ़्त",p2:"7 भाषाएँ",p3:"केवल आधिकारिक लिंक",p4:"हम SSN कभी नहीं माँगते",ch:"मुफ़्त फंड जाँच",ch_p:"लगभग एक मिनट। आपके जवाब आपके फ़ोन में ही रहते हैं।",q_by:"बच्चे का जन्म वर्ष",q_kids:"परिवार में बच्चे",q_ssn:"क्या आपके बच्चे के पास सोशल सिक्योरिटी नंबर है?",yes:"हाँ",no:"नहीं",q_ok:"क्या आप ओक्लाहोमा में रहते हैं?",q_school:"स्कूल",s_none:"अभी स्कूल नहीं जाता",s_pub:"सरकारी स्कूल",s_priv:"प्राइवेट स्कूल",s_home:"घर पर पढ़ाई",q_grade:"कक्षा",q_inc:"परिवार की सालाना आय (लगभग)",see:"मेरे मुफ़्त नतीजे देखें",res_h:"आपके बच्चे के मुफ़्त नतीजे",res_p:"आपके जवाबों के आधार पर। अंतिम फैसला हर कार्यक्रम करता है। आधिकारिक वेबसाइटों पर आवेदन हमेशा मुफ़्त है।",again:"दूसरे बच्चे की जाँच करें",open:"अभी खुला",soon:"जल्द खुलेगा",how:"आवेदन कैसे करें, मुफ़्त",docs:"तैयार रखें",offsite:"आधिकारिक वेबसाइट",g529_h:"मुफ़्त 529 गाइड",g529_p:"Oklahoma 529 राज्य की कॉलेज बचत योजना है। खाता खोलने और पैसा इस्तेमाल करने का तरीका, कदम-दर-कदम।",o_h:"Oklahoma 529 खाता खोलें",o_go:"Oklahoma529.com पर खोलें",w_h:"पैसा इस्तेमाल करें: निकासी का अनुरोध",w_note:"529 में कर्ज़ की सुविधा नहीं है और कभी क्रेडिट जाँच नहीं होती। यह आपका पैसा है; केवल खाताधारक निकासी माँग सकता है।",w_go:"Oklahoma 529 सवाल-जवाब",r_h:"मुफ़्त रिमाइंडर",r_p:"कई कार्यक्रम साल में कुछ ही हफ़्ते खुलते हैं। समय आने पर हम आपको ईमेल करेंगे। मुफ़्त, कभी भी बंद करें।",r_name:"आपका नाम",r_email:"ईमेल",r_phone:"मोबाइल नंबर (वैकल्पिक)",r_city:"शहर",r_which:"मुझे याद दिलाएँ",rm_pctc:"Parental Choice Tax Credit (15 मार्च 2027 को खुलेगा)",rm_okst:"Trump Accounts के लिए ओक्लाहोमा के $250 (2027 की शुरुआत में अपेक्षित)",rm_prom:"Oklahoma's Promise (कक्षा 8 से 11)",rm_fafsa:"कॉलेज के लिए FAFSA",r_priv:"हम आपका संपर्क केवल ये रिमाइंडर भेजने के लिए इस्तेमाल करते हैं। कभी नहीं बेचते। नीचे गोपनीयता नोट देखें।",r_btn:"मुझे मुफ़्त रिमाइंडर भेजें",r_ok:"हो गया! हम आपको याद दिलाएँगे। धन्यवाद, {name}।",r_err:"कृपया अपना नाम और सही ईमेल डालें।",net_err:"कुछ गड़बड़ हुई। कृपया फिर से कोशिश करें।",p_h:"साझेदार और दानदाता",p_p:"स्कूल, सामुदायिक समूह, बैंक, नियोक्ता और दानदाता: ज़्यादा परिवारों को उनका हक़ का पैसा खोजने में मदद करें। बताइए आप कैसे मदद करना चाहेंगे।",p_org:"संगठन (या आपका नाम, अगर व्यक्तिगत दान है)",p_type:"मैं हूँ",pt_donor:"दानदाता",pt_school:"स्कूल",pt_edu:"सामुदायिक या शैक्षिक समूह",pt_bank:"बैंक या क्रेडिट यूनियन",pt_emp:"नियोक्ता",pt_other:"अन्य",p_name:"संपर्क व्यक्ति का नाम",p_msg:"आप कैसे मदद करना चाहेंगे?",p_btn:"भेजें",p_ok:"धन्यवाद! हम जल्द संपर्क करेंगे।",p_err:"कृपया संगठन, नाम और सही ईमेल भरें।",ft_h1:"सरकारी वेबसाइट नहीं",ft_1:"हम एक स्वतंत्र, मुफ़्त सूचना सेवा हैं। हम किसी सरकारी एजेंसी, कार्यक्रम या स्कूल का हिस्सा नहीं हैं और न ही उनसे समर्थित हैं। हर कार्यक्रम खुद फैसला करता है; हम मंज़ूरी का वादा नहीं कर सकते। नियम हमेशा आधिकारिक वेबसाइटों पर पुष्टि करें।",ft_h2:"हमेशा मुफ़्त",ft_2:"हम परिवारों से कोई शुल्क नहीं लेते। हम कभी सोशल सिक्योरिटी नंबर, बैंक लॉगिन या पासवर्ड नहीं माँगते। जो कोई मुफ़्त सरकारी पैसे के लिए भुगतान माँगे, वह धोखेबाज़ हो सकता है।",ft_h3:"गोपनीयता",ft_3:"फंड जाँच आपके डिवाइस पर चलती है; आपके जवाब हमें नहीं भेजे जाते। अगर आप रिमाइंडर माँगते हैं या साझेदार के रूप में संपर्क करते हैं, तो हम आपका नाम और संपर्क केवल उसी के लिए रखते हैं, कभी नहीं बेचते और माँगने पर हटा देते हैं। हम बिना कुकी के विज़िट गिनते हैं।",ft_4:"केवल सामान्य जानकारी, कानूनी, टैक्स या निवेश सलाह नहीं। नियम दिसंबर 2026 के अनुसार।",yr:"/वर्ष",gr:"कक्षा",k:"किंडरगार्टन",none:"अभी आपके जवाबों से कोई कार्यक्रम मेल नहीं खाता। नीचे मुफ़्त रिमाइंडर लें या दूसरे बच्चे की जाँच करें।"}
+};
+/* Program guides: full text in English, Spanish and Lao; other languages fall back to English for now. */
+const G={
+en:{
+t1000:{n:"Trump Account + $1,000 from the U.S. Treasury",w:"Every child under 18 with a Social Security number already has a Trump Account. Babies born 2025 to 2028 can also get a one-time $1,000.",s:["Download the official Trump Accounts app (iPhone or Android), or start at TrumpAccounts.gov.","Claim your child's account as the parent or guardian.","Choose the $1,000 Treasury contribution in the app.","It is free. Never pay anyone, and never use a link someone sends you."],d:"Your child's Social Security number, your photo ID"},
+tacct:{n:"Trump Account",w:"Every child under 18 with a Social Security number already has a Trump Account. Claim it so family, employers and programs can add money.",s:["Download the official Trump Accounts app, or start at TrumpAccounts.gov.","Claim your child's account as the parent or guardian.","It is free. Never pay anyone to claim it."],d:"Your child's Social Security number, your photo ID"},
+dell:{n:"$250 gift from Michael and Susan Dell",w:"Children born 2016 to 2024 in eligible ZIP codes got $250 in their Trump Account. The deposits finished October 9, 2026, so there is nothing to apply for.",s:["Claim your child's Trump Account (see above).","Open the account in the app: if your ZIP code qualified, the $250 is already there.","Check eligibility at InvestAmerica.org."],d:""},
+okst:{n:"Oklahoma $250 for your child's Trump Account",w:"Oklahoma will add $250 to Trump Accounts for about 50,000 children. The application is not open yet; it is expected in early 2027.",s:["Claim the Trump Account first. The state adds money only to an existing account.","Sign up for our free reminder below; we will tell you when the state opens the application."],d:""},
+pctc:{n:"Parental Choice Tax Credit",w:"Oklahoma pays $5,000 to $7,500 a year per child toward private school tuition and fees ($1,000 for homeschool costs), depending on income.",s:["Ask your private school if it takes part, and ask for your child's Enrollment Verification Number (EVN).","Create a login on OkTAP, the Oklahoma Tax Commission website.","Apply on OkTAP from March 15, 2027 (9 a.m.) to June 15, 2027. Apply early: families earning $150,000 or less get priority in the first weeks.","The check goes to your child's school; you sign it over for tuition."],d:"EVN from the school, your latest tax return, proof you live in Oklahoma"},
+prom:{n:"Oklahoma's Promise",w:"Free tuition at Oklahoma public colleges for students from families under the income limit who sign up in grades 8 to 11.",s:["Apply online at OKPromise.org while your child is in grade 8, 9, 10 or 11. A parent signs too.","Your child takes the required high school courses, keeps at least a 2.5 GPA and stays out of trouble.","In senior year, fill out the FAFSA."],d:"Your latest tax return or income proof, your child's school information"},
+promL:{n:"Oklahoma's Promise (later)",w:"Your child can apply in grades 8 to 11 if your family income stays under the limit. Free college tuition is the reward.",s:["Sign up for our free reminder below.","Help your child build good grades and attendance now."],d:""},
+ok529:{n:"Oklahoma 529 college savings",w:"A tax-advantaged savings account for college, career school and K-12 tuition. Free to open, any amount.",s:["Open online at Oklahoma529.com. There is no cost to open and no sales or maintenance fees.","Save any amount; grandparents and friends can give too.","Oklahoma lets you deduct up to $10,000 a year ($20,000 for joint filers) from state income tax."],d:"Your photo ID and bank details, your child's Social Security number"},
+s529:{n:"Your state's 529 plan",w:"Every state has a 529 college savings plan, often with a state tax break.",s:["Compare your state's plan at CollegeSavings.org.","Open it on the plan's official website. It is free to open."],d:""},
+fafsa:{n:"FAFSA: federal student aid",w:"The one free form for college money: Pell Grants, state grants, and Oklahoma's Promise payout.",s:["Create StudentAid.gov accounts for the student and one parent.","Fill out the FAFSA for the school year ahead. It is free; never pay a website to file it."],d:"Tax returns, Social Security numbers for the FAFSA itself"},
+hs:{n:"Head Start and Early Head Start",w:"Free preschool, meals and family support for young children in lower-income families.",s:["Find a center near you at HeadStart.gov.","Call the center and ask about openings and income rules."],d:"Proof of income, child's birth certificate"},
+nossn:{n:"No Social Security number yet?",w:"Trump Accounts and most federal programs need the child's SSN. You can ask for one at the Social Security office or when you get a birth certificate.",s:["Visit SSA.gov to learn how to apply for your child's number."],d:""}},
+es:{
+t1000:{n:"Cuenta Trump + $1,000 del Tesoro de EE. UU.",w:"Todo niño menor de 18 años con número de Seguro Social ya tiene una Cuenta Trump. Los bebés nacidos de 2025 a 2028 también pueden recibir $1,000 una sola vez.",s:["Descargue la app oficial Trump Accounts (iPhone o Android), o empiece en TrumpAccounts.gov.","Reclame la cuenta de su hijo como padre o tutor.","Elija la contribución de $1,000 del Tesoro en la app.","Es gratis. Nunca pague a nadie ni use enlaces que le envíen."],d:"Número de Seguro Social del niño, su identificación con foto"},
+tacct:{n:"Cuenta Trump",w:"Todo niño menor de 18 años con número de Seguro Social ya tiene una Cuenta Trump. Reclámela para que familia, empleadores y programas puedan depositar.",s:["Descargue la app oficial Trump Accounts, o empiece en TrumpAccounts.gov.","Reclame la cuenta de su hijo como padre o tutor.","Es gratis. Nunca pague a nadie por reclamarla."],d:"Número de Seguro Social del niño, su identificación con foto"},
+dell:{n:"Regalo de $250 de Michael y Susan Dell",w:"Los niños nacidos de 2016 a 2024 en códigos postales elegibles recibieron $250 en su Cuenta Trump. Los depósitos terminaron el 9 de octubre de 2026; no hay que solicitar nada.",s:["Reclame la Cuenta Trump de su hijo (vea arriba).","Abra la cuenta en la app: si su código postal calificó, los $250 ya están ahí.","Revise la elegibilidad en InvestAmerica.org."],d:""},
+okst:{n:"$250 de Oklahoma para la Cuenta Trump",w:"Oklahoma agregará $250 a las Cuentas Trump de unos 50,000 niños. La solicitud aún no abre; se espera a inicios de 2027.",s:["Primero reclame la Cuenta Trump. El estado solo deposita en una cuenta existente.","Pida nuestro recordatorio gratis abajo; le avisaremos cuando el estado abra la solicitud."],d:""},
+pctc:{n:"Crédito Fiscal Parental Choice",w:"Oklahoma paga de $5,000 a $7,500 al año por niño para la matrícula de escuela privada ($1,000 para gastos de educación en casa), según el ingreso.",s:["Pregunte a su escuela privada si participa y pida el Número de Verificación de Inscripción (EVN) de su hijo.","Cree una cuenta en OkTAP, el sitio de la Comisión de Impuestos de Oklahoma.","Solicite en OkTAP del 15 de marzo de 2027 (9 a.m.) al 15 de junio de 2027. Solicite temprano: las familias con ingresos de $150,000 o menos tienen prioridad en las primeras semanas.","El cheque va a la escuela; usted lo endosa para la matrícula."],d:"EVN de la escuela, su última declaración de impuestos, prueba de que vive en Oklahoma"},
+prom:{n:"Oklahoma's Promise",w:"Matrícula gratis en universidades públicas de Oklahoma para estudiantes de familias bajo el límite de ingresos que se inscriben en los grados 8 a 11.",s:["Solicite en línea en OKPromise.org mientras su hijo esté en grado 8, 9, 10 u 11. Un padre también firma.","Su hijo toma los cursos requeridos, mantiene un promedio de al menos 2.5 y buena conducta.","En el último año, llene la FAFSA."],d:"Su última declaración de impuestos o prueba de ingresos, datos de la escuela"},
+promL:{n:"Oklahoma's Promise (más adelante)",w:"Su hijo puede solicitar en los grados 8 a 11 si el ingreso familiar sigue bajo el límite. El premio es matrícula universitaria gratis.",s:["Pida nuestro recordatorio gratis abajo.","Ayude a su hijo a tener buenas notas y asistencia desde ahora."],d:""},
+ok529:{n:"Ahorro universitario Oklahoma 529",w:"Una cuenta de ahorro con ventajas fiscales para universidad, escuela técnica y matrícula K-12. Abrirla es gratis, con cualquier monto.",s:["Abra en línea en Oklahoma529.com. Abrir no cuesta nada y no hay cargos de venta ni de mantenimiento.","Ahorre cualquier monto; abuelos y amigos también pueden regalar.","Oklahoma le deja deducir hasta $10,000 al año ($20,000 en declaración conjunta) del impuesto estatal."],d:"Su identificación con foto y datos bancarios, Seguro Social del niño"},
+s529:{n:"El plan 529 de su estado",w:"Cada estado tiene un plan 529 de ahorro universitario, a menudo con beneficio fiscal estatal.",s:["Compare el plan de su estado en CollegeSavings.org.","Ábralo en el sitio oficial del plan. Abrirlo es gratis."],d:""},
+fafsa:{n:"FAFSA: ayuda federal para estudiantes",w:"El único formulario gratis para dinero universitario: Becas Pell, becas estatales y el pago de Oklahoma's Promise.",s:["Cree cuentas en StudentAid.gov para el estudiante y un padre.","Llene la FAFSA para el próximo año escolar. Es gratis; nunca pague a un sitio para presentarla."],d:"Declaraciones de impuestos, números de Seguro Social para la FAFSA"},
+hs:{n:"Head Start y Early Head Start",w:"Preescolar gratis, comidas y apoyo familiar para niños pequeños de familias de bajos ingresos.",s:["Busque un centro cercano en HeadStart.gov.","Llame al centro y pregunte por cupos y reglas de ingresos."],d:"Prueba de ingresos, acta de nacimiento del niño"},
+nossn:{n:"¿Aún no tiene número de Seguro Social?",w:"Las Cuentas Trump y la mayoría de programas federales necesitan el SSN del niño. Puede pedirlo en la oficina del Seguro Social o al obtener el acta de nacimiento.",s:["Visite SSA.gov para saber cómo solicitar el número de su hijo."],d:""}},
+lo:{
+t1000:{n:"ບັນຊີ Trump + $1,000 ຈາກກະຊວງການຄັງສະຫະລັດ",w:"ເດັກອາຍຸຕ່ຳກວ່າ 18 ປີທີ່ມີເລກ SSN ທຸກຄົນມີບັນຊີ Trump ແລ້ວ. ເດັກທີ່ເກີດປີ 2025 ຫາ 2028 ຍັງໄດ້ຮັບ $1,000 ຄັ້ງດຽວ.",s:["ດາວໂຫຼດແອັບ Trump Accounts ທາງການ (iPhone ຫຼື Android), ຫຼື ເລີ່ມທີ່ TrumpAccounts.gov.","ຮັບບັນຊີຂອງລູກໃນນາມພໍ່ແມ່ ຫຼື ຜູ້ປົກຄອງ.","ເລືອກຮັບເງິນ $1,000 ຈາກກະຊວງການຄັງໃນແອັບ.","ຟຣີ. ຢ່າຈ່າຍເງິນໃຫ້ໃຜ ແລະ ຢ່າໃຊ້ລິ້ງທີ່ຄົນອື່ນສົ່ງມາ."],d:"ເລກ SSN ຂອງລູກ, ບັດປະຈຳຕົວມີຮູບຂອງທ່ານ"},
+tacct:{n:"ບັນຊີ Trump",w:"ເດັກອາຍຸຕ່ຳກວ່າ 18 ປີທີ່ມີເລກ SSN ທຸກຄົນມີບັນຊີ Trump ແລ້ວ. ຮັບບັນຊີໄວ້ ເພື່ອໃຫ້ຄອບຄົວ, ນາຍຈ້າງ ແລະ ໂຄງການຕ່າງໆ ໃສ່ເງິນໄດ້.",s:["ດາວໂຫຼດແອັບ Trump Accounts ທາງການ, ຫຼື ເລີ່ມທີ່ TrumpAccounts.gov.","ຮັບບັນຊີຂອງລູກໃນນາມພໍ່ແມ່ ຫຼື ຜູ້ປົກຄອງ.","ຟຣີ. ຢ່າຈ່າຍເງິນໃຫ້ໃຜເພື່ອຮັບບັນຊີ."],d:"ເລກ SSN ຂອງລູກ, ບັດປະຈຳຕົວມີຮູບຂອງທ່ານ"},
+dell:{n:"ເງິນຂອງຂວັນ $250 ຈາກ Michael ແລະ Susan Dell",w:"ເດັກທີ່ເກີດປີ 2016 ຫາ 2024 ໃນລະຫັດໄປສະນີທີ່ມີສິດ ໄດ້ຮັບ $250 ໃນບັນຊີ Trump. ການໂອນສຳເລັດແລ້ວວັນທີ 9 ຕຸລາ 2026, ບໍ່ຕ້ອງສະໝັກຫຍັງ.",s:["ຮັບບັນຊີ Trump ຂອງລູກ (ເບິ່ງຂ້າງເທິງ).","ເປີດບັນຊີໃນແອັບ: ຖ້າລະຫັດໄປສະນີຂອງທ່ານມີສິດ, ເງິນ $250 ຢູ່ໃນນັ້ນແລ້ວ.","ກວດສິດທີ່ InvestAmerica.org."],d:""},
+okst:{n:"ເງິນ $250 ຂອງໂອກລາໂຮມາ ສຳລັບບັນຊີ Trump",w:"ລັດໂອກລາໂຮມາຈະເພີ່ມ $250 ໃສ່ບັນຊີ Trump ຂອງເດັກປະມານ 50,000 ຄົນ. ຍັງບໍ່ເປີດຮັບສະໝັກ; ຄາດວ່າຕົ້ນປີ 2027.",s:["ຮັບບັນຊີ Trump ກ່ອນ. ລັດໃສ່ເງິນໃຫ້ບັນຊີທີ່ມີແລ້ວເທົ່ານັ້ນ.","ສະໝັກຮັບແຈ້ງເຕືອນຟຣີຂ້າງລຸ່ມ; ພວກເຮົາຈະບອກເມື່ອລັດເປີດຮັບສະໝັກ."],d:""},
+pctc:{n:"Parental Choice Tax Credit (ເງິນຄືນພາສີ)",w:"ລັດໂອກລາໂຮມາຈ່າຍ $5,000 ຫາ $7,500 ຕໍ່ປີຕໍ່ເດັກ ສຳລັບຄ່າຮຽນໂຮງຮຽນເອກະຊົນ ($1,000 ສຳລັບການຮຽນຢູ່ເຮືອນ), ຂຶ້ນກັບລາຍໄດ້.",s:["ຖາມໂຮງຮຽນເອກະຊົນວ່າເຂົ້າຮ່ວມບໍ່ ແລະ ຂໍເລກ EVN (Enrollment Verification Number) ຂອງລູກ.","ສ້າງບັນຊີໃນ OkTAP, ເວັບໄຊຂອງກົມພາສີລັດໂອກລາໂຮມາ.","ສະໝັກໃນ OkTAP ແຕ່ 15 ມີນາ 2027 (9 ໂມງເຊົ້າ) ຫາ 15 ມິຖຸນາ 2027. ສະໝັກໄວ: ຄອບຄົວລາຍໄດ້ $150,000 ຫຼື ໜ້ອຍກວ່າ ໄດ້ສິດກ່ອນໃນອາທິດທຳອິດ.","ເຊັກສົ່ງໄປໂຮງຮຽນ; ທ່ານເຊັນມອບໃຫ້ໂຮງຮຽນສຳລັບຄ່າຮຽນ."],d:"ເລກ EVN ຈາກໂຮງຮຽນ, ໃບແຈ້ງພາສີຫຼ້າສຸດ, ຫຼັກຖານວ່າອາໄສຢູ່ໂອກລາໂຮມາ"},
+prom:{n:"Oklahoma's Promise",w:"ຮຽນຟຣີຢູ່ວິທະຍາໄລລັດຂອງໂອກລາໂຮມາ ສຳລັບນັກຮຽນຈາກຄອບຄົວທີ່ມີລາຍໄດ້ຕ່ຳກວ່າເກນ ທີ່ສະໝັກໃນຊັ້ນ 8 ຫາ 11.",s:["ສະໝັກອອນລາຍທີ່ OKPromise.org ຕອນລູກຮຽນຊັ້ນ 8, 9, 10 ຫຼື 11. ພໍ່ແມ່ເຊັນນຳ.","ລູກຮຽນວິຊາທີ່ກຳນົດ, ຮັກສາຄະແນນສະເລ່ຍຢ່າງໜ້ອຍ 2.5 ແລະ ປະພຶດດີ.","ປີສຸດທ້າຍ ໃຫ້ຕື່ມແບບຟອມ FAFSA."],d:"ໃບແຈ້ງພາສີ ຫຼື ຫຼັກຖານລາຍໄດ້, ຂໍ້ມູນໂຮງຮຽນຂອງລູກ"},
+promL:{n:"Oklahoma's Promise (ພາຍຫຼັງ)",w:"ລູກທ່ານສະໝັກໄດ້ໃນຊັ້ນ 8 ຫາ 11 ຖ້າລາຍໄດ້ຄອບຄົວຍັງຕ່ຳກວ່າເກນ. ລາງວັນແມ່ນຮຽນມະຫາວິທະຍາໄລຟຣີ.",s:["ສະໝັກຮັບແຈ້ງເຕືອນຟຣີຂ້າງລຸ່ມ.","ຊ່ວຍລູກໃຫ້ຮຽນເກັ່ງ ແລະ ມາໂຮງຮຽນສະໝ່ຳສະເໝີຕັ້ງແຕ່ດຽວນີ້."],d:""},
+ok529:{n:"ເງິນອອມການສຶກສາ Oklahoma 529",w:"ບັນຊີອອມເງິນທີ່ໄດ້ສິດທິພິເສດທາງພາສີ ສຳລັບມະຫາວິທະຍາໄລ, ໂຮງຮຽນວິຊາຊີບ ແລະ ຄ່າຮຽນ K-12. ເປີດຟຣີ, ຈຳນວນເທົ່າໃດກໍໄດ້.",s:["ເປີດອອນລາຍທີ່ Oklahoma529.com. ບໍ່ມີຄ່າເປີດ, ບໍ່ມີຄ່າຂາຍ ຫຼື ຄ່າຮັກສາບັນຊີ.","ອອມເທົ່າໃດກໍໄດ້; ພໍ່ຕູ້ແມ່ຕູ້ ແລະ ໝູ່ເພື່ອນໃຫ້ເງິນໄດ້.","ລັດໂອກລາໂຮມາໃຫ້ຫັກພາສີລັດໄດ້ສູງສຸດ $10,000 ຕໍ່ປີ ($20,000 ສຳລັບຍື່ນຮ່ວມກັນ)."],d:"ບັດປະຈຳຕົວມີຮູບ ແລະ ຂໍ້ມູນທະນາຄານ, ເລກ SSN ຂອງລູກ"},
+s529:{n:"ແຜນ 529 ຂອງລັດທ່ານ",w:"ທຸກລັດມີແຜນອອມເງິນ 529 ເພື່ອມະຫາວິທະຍາໄລ, ສ່ວນຫຼາຍໄດ້ຫຼຸດພາສີລັດ.",s:["ປຽບທຽບແຜນຂອງລັດທ່ານທີ່ CollegeSavings.org.","ເປີດຢູ່ເວັບໄຊທາງການຂອງແຜນ. ເປີດຟຣີ."],d:""},
+fafsa:{n:"FAFSA: ທຶນຊ່ວຍເຫຼືອນັກສຶກສາຂອງລັດຖະບານກາງ",w:"ແບບຟອມຟຣີອັນດຽວສຳລັບທຶນມະຫາວິທະຍາໄລ: Pell Grant, ທຶນຂອງລັດ ແລະ ເງິນຈາກ Oklahoma's Promise.",s:["ສ້າງບັນຊີ StudentAid.gov ສຳລັບນັກຮຽນ ແລະ ພໍ່ ຫຼື ແມ່ໜຶ່ງຄົນ.","ຕື່ມ FAFSA ສຳລັບສົກຮຽນໜ້າ. ຟຣີ; ຢ່າຈ່າຍເງິນໃຫ້ເວັບໄຊໃດເພື່ອຍື່ນ."],d:"ໃບແຈ້ງພາສີ, ເລກ SSN ສຳລັບແບບຟອມ FAFSA"},
+hs:{n:"Head Start ແລະ Early Head Start",w:"ອະນຸບານຟຣີ, ອາຫານ ແລະ ການຊ່ວຍເຫຼືອຄອບຄົວ ສຳລັບເດັກນ້ອຍໃນຄອບຄົວລາຍໄດ້ຕ່ຳ.",s:["ຊອກສູນໃກ້ບ້ານທີ່ HeadStart.gov.","ໂທຫາສູນ ແລະ ຖາມກ່ຽວກັບບ່ອນວ່າງ ແລະ ເງື່ອນໄຂລາຍໄດ້."],d:"ຫຼັກຖານລາຍໄດ້, ໃບເກີດຂອງລູກ"},
+nossn:{n:"ຍັງບໍ່ມີເລກ SSN ບໍ?",w:"ບັນຊີ Trump ແລະ ໂຄງການສ່ວນໃຫຍ່ຂອງລັດຖະບານກາງ ຕ້ອງການເລກ SSN ຂອງເດັກ. ທ່ານຂໍໄດ້ທີ່ຫ້ອງການປະກັນສັງຄົມ ຫຼື ຕອນເຮັດໃບເກີດ.",s:["ເຂົ້າ SSA.gov ເພື່ອຮູ້ວິທີຂໍເລກໃຫ້ລູກ."],d:""}}
+};
+const OPEN529={en:["Go to Oklahoma529.com/open, or use the ReadySave 529 app. Opening is free.","You (parent or grandparent) are the owner; your child is the beneficiary.","Choose an investment option. Age-based options adjust as your child grows.","Add money once or set up an automatic monthly deposit. Any amount helps.","Keep your account number. You can deduct up to $10,000 a year ($20,000 joint) on your Oklahoma tax return."],es:["Vaya a Oklahoma529.com/open, o use la app ReadySave 529. Abrir es gratis.","Usted (padre o abuelo) es el dueño; su hijo es el beneficiario.","Elija una opción de inversión. Las opciones por edad se ajustan mientras su hijo crece.","Deposite una vez o programe un depósito mensual automático. Cualquier monto ayuda.","Guarde su número de cuenta. Puede deducir hasta $10,000 al año ($20,000 conjunta) en su declaración de Oklahoma."],lo:["ເຂົ້າ Oklahoma529.com/open ຫຼື ໃຊ້ແອັບ ReadySave 529. ເປີດຟຣີ.","ທ່ານ (ພໍ່ແມ່ ຫຼື ພໍ່ຕູ້ແມ່ຕູ້) ເປັນເຈົ້າຂອງ; ລູກເປັນຜູ້ຮັບຜົນປະໂຫຍດ.","ເລືອກທາງເລືອກການລົງທຶນ. ທາງເລືອກຕາມອາຍຸຈະປັບຕາມອາຍຸຂອງລູກ.","ໃສ່ເງິນເທື່ອດຽວ ຫຼື ຕັ້ງໃຫ້ໂອນອັດຕະໂນມັດທຸກເດືອນ. ເທົ່າໃດກໍຊ່ວຍໄດ້.","ເກັບເລກບັນຊີໄວ້. ທ່ານຫັກພາສີລັດໂອກລາໂຮມາໄດ້ສູງສຸດ $10,000 ຕໍ່ປີ ($20,000 ຍື່ນຮ່ວມ)."]};
+const W529={en:["Pay the school bill, or plan to, in the same calendar year you take the money out.","The account owner requests the withdrawal online, by phone or by form. It can go to you, the student or the school.","Fund early: new deposits cannot be withdrawn until 8 business days after the plan gets them.","Expect about 5 to 10 business days for the money to arrive. Changing your address or bank details adds a hold.","Keep receipts. You will get IRS Form 1099-Q by January 31 of the next year."],es:["Pague la cuenta de la escuela, o planee hacerlo, en el mismo año calendario en que saca el dinero.","El dueño de la cuenta pide el retiro en línea, por teléfono o por formulario. Puede ir a usted, al estudiante o a la escuela.","Deposite con tiempo: los depósitos nuevos no se pueden retirar hasta 8 días hábiles después de que el plan los recibe.","Calcule unos 5 a 10 días hábiles para recibir el dinero. Cambiar su dirección o datos bancarios agrega una espera.","Guarde los recibos. Recibirá el Formulario 1099-Q del IRS antes del 31 de enero del año siguiente."],lo:["ຈ່າຍຄ່າຮຽນ ຫຼື ວາງແຜນຈ່າຍ ໃນປີປະຕິທິນດຽວກັນກັບທີ່ຖອນເງິນ.","ເຈົ້າຂອງບັນຊີຂໍຖອນອອນລາຍ, ທາງໂທລະສັບ ຫຼື ແບບຟອມ. ສົ່ງໃຫ້ທ່ານ, ນັກຮຽນ ຫຼື ໂຮງຮຽນໄດ້.","ໃສ່ເງິນລ່ວງໜ້າ: ເງິນທີ່ຫາກໍໃສ່ ຖອນບໍ່ໄດ້ຈົນກວ່າ 8 ວັນລັດຖະການຫຼັງແຜນໄດ້ຮັບ.","ຄາດວ່າເງິນຈະມາຮອດໃນ 5 ຫາ 10 ວັນລັດຖະການ. ການປ່ຽນທີ່ຢູ່ ຫຼື ຂໍ້ມູນທະນາຄານ ຈະເຮັດໃຫ້ຊ້າລົງ.","ເກັບໃບບິນໄວ້. ທ່ານຈະໄດ້ຮັບແບບຟອມ 1099-Q ຂອງ IRS ກ່ອນ 31 ມັງກອນ ປີຕໍ່ໄປ."]};
+let L=(()=>{try{const v=localStorage.getItem("elc_lang");if(v&&UI[v])return v}catch(e){}const n=(navigator.language||"en").slice(0,2);return UI[n]?n:"en"})();
+const t=(k,v)=>{let s=(UI[L]&&UI[L][k])||UI.en[k]||k;if(v)for(const x in v)s=s.split("{"+x+"}").join(v[x]);return s};
+const gp=id=>(G[L]&&G[L][id])||G.en[id];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fm=n=>"$"+Number(n).toLocaleString("en-US");
+function applyLang(){
+  document.documentElement.lang=L;$("lng").value=L;
+  document.querySelectorAll("[data-t]").forEach(el=>{el.textContent=t(el.dataset.t)});
+  fillGrades();
+  $("o_list").innerHTML=(OPEN529[L]||OPEN529.en).map(x=>"<li>"+esc(x)+"</li>").join("");
+  $("w_list").innerHTML=(W529[L]||W529.en).map(x=>"<li>"+esc(x)+"</li>").join("");
+  if(last)render(last);
+}
+function fillYears(){const s=$("by");for(let y=YEAR+1;y>=YEAR-24;y--){const o=document.createElement("option");o.value=y;o.textContent=y;if(y===YEAR-6)o.selected=true;s.appendChild(o)}}
+function fillGrades(){const g=$("grade"),cur=g.value;g.innerHTML='<option value="0">'+esc(t("k"))+'</option>'+[1,2,3,4,5,6,7,8,9,10,11,12].map(n=>'<option value="'+n+'">'+esc(t("gr"))+" "+n+"</option>").join("");if(cur)g.value=cur}
+function syncGrade(){$("gradeBox").style.display=$("school").value==="none"?"none":"block"}
+function pctcAmt(inc,home){if(home)return 1000;return inc<=75000?7500:inc<=150000?7000:inc<=225000?6500:inc<=250000?6000:5000}
+function promLimit(k){return k<=2?60000:k<=4?70000:80000}
+function match(a){
+  const age=YEAR-a.by,out=[],minor=age<18;
+  if(a.ssn&&minor){
+    if(a.by>=2025&&a.by<=2028)out.push({id:"t1000",amt:"$1,000",st:"open",u:URL.trump});
+    else out.push({id:"tacct",amt:"",st:"open",u:URL.trump});
+    if(a.by>=2016&&a.by<=2024)out.push({id:"dell",amt:"$250",st:"open",u:URL.dell});
+    if(a.ok)out.push({id:"okst",amt:"$250",st:"soon",u:URL.okst});
+  }
+  if(!a.ssn&&minor)out.push({id:"nossn",amt:"",st:"open",u:"https://www.ssa.gov/number-card/request-number-first-time"});
+  if(a.ok&&(a.school==="priv"||a.school==="home"))out.push({id:"pctc",amt:fm(pctcAmt(a.inc,a.school==="home"))+t("yr"),st:"soon",u:URL.pctc});
+  if(a.ok&&a.inc<=promLimit(a.kids)&&a.school!=="none"){
+    if(a.grade>=8&&a.grade<=11)out.push({id:"prom",amt:"",st:"open",u:URL.prom});
+    else if(a.grade<8)out.push({id:"promL",amt:"",st:"soon",u:URL.prom});
+  }
+  if(age<=5&&a.school==="none"&&a.inc<=60000)out.push({id:"hs",amt:"",st:"open",u:URL.hs});
+  if(age>=14||a.grade>=9)out.push({id:"fafsa",amt:"",st:"open",u:URL.fafsa});
+  out.push(a.ok?{id:"ok529",amt:"",st:"open",u:URL.ok529}:{id:"s529",amt:"",st:"open",u:URL.s529});
+  return out;
+}
+let last=null;
+function render(a){
+  const list=match(a);
+  $("list").innerHTML=list.length?list.map(m=>{const g=gp(m.id),host=m.u.replace(/^https?:\/\/(www\.)?/,"").split("/")[0];
+    return '<article class="prog"><h3>'+esc(g.n)+'</h3>'+(m.amt?'<div class="amt">'+esc(m.amt)+'</div>':'')+'<span class="chip '+(m.st==="open"?"c-open":"c-soon")+'">'+esc(t(m.st==="open"?"open":"soon"))+'</span><p>'+esc(g.w)+'</p><b>'+esc(t("how"))+'</b><ol>'+g.s.map(x=>"<li>"+esc(x)+"</li>").join("")+'</ol>'+(g.d?'<p class="docs"><b>'+esc(t("docs"))+':</b> '+esc(g.d)+'</p>':'')+'<a class="go" data-p="'+esc(m.id)+'" href="'+esc(m.u)+'" target="_blank" rel="noopener">'+esc(t("offsite"))+': '+esc(host)+' ↗</a></article>'}).join(""):'<p>'+esc(t("none"))+'</p>';
+}
+async function api(action,body){const r=await fetch("/api/"+action,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});const j=await r.json().catch(()=>({}));if(!r.ok||j.error)throw new Error(j.error||"error");return j}
+$("f").addEventListener("submit",e=>{e.preventDefault();
+  const inc=Number(String($("inc").value).replace(/[^\d.]/g,""))||0;
+  last={by:+$("by").value,kids:+$("kids").value,ssn:document.querySelector('input[name=ssn]:checked').value==="1",ok:document.querySelector('input[name=ok]:checked').value==="1",school:$("school").value,grade:$("school").value==="none"?-1:+$("grade").value,inc};
+  render(last);$("res").style.display="block";$("res").scrollIntoView({behavior:"smooth"});
+});
+$("again").addEventListener("click",()=>{last=null;$("res").style.display="none";$("f").reset();fillYearsSel();syncGrade();$("check").scrollIntoView({behavior:"smooth"})});
+function fillYearsSel(){$("by").value=String(YEAR-6)}
+$("school").addEventListener("change",syncGrade);
+$("lng").addEventListener("change",e=>{L=e.target.value;try{localStorage.setItem("elc_lang",L)}catch(x){}applyLang()});
+const okEmail=v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+$("rf").addEventListener("submit",async e=>{e.preventDefault();$("rerr").textContent="";$("rok").textContent="";
+  const fullName=$("rn").value.trim(),email=$("re").value.trim();
+  if(fullName.length<2||!okEmail(email)){$("rerr").textContent=t("r_err");return}
+  const which=[...document.querySelectorAll('input[name=rm]:checked')].map(x=>x.value);
+  const btn=e.submitter||$("rf").querySelector("button");btn.disabled=true;
+  try{await api("joinWaitlist",{fullName,email,phone:$("rp").value.trim().slice(0,30),city:$("rc").value.trim()||"Oklahoma City",note:("Free reminders: "+which.join(", ")+" | lang: "+L).slice(0,500)});$("rok").textContent=t("r_ok",{name:fullName});$("rf").reset()}
+  catch(x){$("rerr").textContent=t("net_err")}finally{btn.disabled=false}
+});
+$("pf").addEventListener("submit",async e=>{e.preventDefault();$("perr").textContent="";$("pok").textContent="";
+  const orgName=$("po").value.trim(),contactName=$("pn").value.trim(),email=$("pe").value.trim();let type=$("pt").value;
+  if(orgName.length<2||contactName.length<2||!okEmail(email)){$("perr").textContent=t("p_err");return}
+  const donor=type==="donor";if(donor)type="other";
+  const btn=e.submitter||$("pf").querySelector("button");btn.disabled=true;
+  try{await api("registerPartner",{orgName,partnerType:type,contactName,email,phone:$("pp").value.trim().slice(0,30),city:$("pc").value.trim()||"Oklahoma City",servicesInterest:donor?"Donor":"",message:((donor?"[DONOR] ":"")+$("pm").value.trim()).slice(0,1000)});$("pok").textContent=t("p_ok");$("pf").reset()}
+  catch(x){$("perr").textContent=t("net_err")}finally{btn.disabled=false}
+});
+fillYears();syncGrade();applyLang();
+try{if(!sessionStorage.getItem("elc_v")){sessionStorage.setItem("elc_v","1");if(/educationlifecenterusa\.com$|localhost|127\.0\.0\.1|workers\.dev$/.test(location.hostname))fetch("/api/trackVisit",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({path:location.pathname})}).catch(()=>{})}}catch(e){}
+</script>
+</body>
 </html>
